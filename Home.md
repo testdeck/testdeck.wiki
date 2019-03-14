@@ -1,8 +1,10 @@
 # testdeck (TBD:logo)
 
+## Introduction
+
 testdeck empowers you to write object oriented tests using your favourite test framework and assertion framework.
 
-## Features
+### Features
 
 - test suites and test methods
 - skipping of both suites and tests
@@ -13,37 +15,51 @@ testdeck empowers you to write object oriented tests using your favourite test f
 - parametrised tests
 - dependency injection
 
-## Supported Test Frameworks
+### Supported Test Frameworks
 
 - mocha (TBD:linkToProject)
 - jest (TBD:linkToProject)
 - jasmine (TBD:linkToProject)
-- others? (TBD:linkToContribute/TestFrameworks)
+- others? (TBD:linkToContribute#TestFrameworks)
 
-## Supported Assertion Frameworks
+### Supported Assertion Frameworks
 
-- jasmine/expect
-- jest/expect
-- chai
-- node/assert
-- others? (TBD:linkToContribute/Documentation/AssertionFrameworks)
+- jasmine/expect (TBD:linkToProject)
+- jest/expect (TBD:linkToProject)
+- chai (TBD:linkToProject)
+- node/assert (TBD:linkToProject)
+- others? (TBD:linkToContribute#AssertionFrameworks)
 
-## Supported Languages
+### Supported Languages
 
 - ECMAScript/babel (TBD:linkToProject)
 - TypeScript (TBD:linkToProject)
 - CoffeeScript (TBD:linkToProject, TBD:verifyItsWorking)
-- others? (TBD:linkToContribute/Languages)
+- others? (TBD:linkToContribute#Languages)
 
-## Supported Environments
+### Supported Environments
 
 - node (TBD:linkToProject)
 - karma (TBD:linkToProject)
-- others? (TBD:linkToContribute/Environments)
+- others? (TBD:linkToContribute#Environments)
 
-## Supported Operating Systems
+### Supported Operating Systems
 
-- Linux (TBD:linkToOS)
-- OS X (TBD:linkToOS)
-- Windows 10 (TBD:linkToOS)
-- others? (TBD:linkToContribute/Documentation/OS)
+- Linux (TBD:linkToOS#Linux)
+- OS X (TBD:linkToOS#OSX)
+- Windows 10 (TBD:linkToOS#Windows10)
+- others? (TBD:linkToContribute#OS)
+
+## Further Reading
+
+- Declaring Suites and Tests
+- Parametrising Suites and Tests
+- Skipping Suites or Individual Tests
+- Declaring Pending Tests
+- Focused Testing
+- Parametrised Tests
+- Inheritance
+- Dependency Injection
+
+- Contributing
+
