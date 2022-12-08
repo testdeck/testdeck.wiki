@@ -38,7 +38,7 @@ to clean specific package[s] only.
 
 Recursively runs the `clean-all` target in all packages using `lerna`.
 
-Do not scope this.
+Important: Do not scope this.
 
 Note: This prepares the working directory for a clean `npm install`.
 
