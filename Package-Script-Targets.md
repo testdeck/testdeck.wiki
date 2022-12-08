@@ -10,6 +10,8 @@ Runs `lerna-changelog`.
 
 Recursively runs the `build` target in all packages using `lerna`.
 
+Note: You should first run `clean` to remove stale data in the packages' `dist` folders.
+
 Use
 
 ```
@@ -21,6 +23,8 @@ to build specific package[s] only.
 ### clean
 
 Recursively runs the `clean` target in all packages using `lerna`.
+
+Note: This prepares [all] packages for a clean `build`.
 
 Use
 
@@ -36,9 +40,17 @@ Recursively runs the `clean-all` target in all packages using `lerna`.
 
 Do not scope this.
 
+Note: This prepares the working directory for a clean `npm install`.
+
+Note: You have to use this whenever you switch between branches unless these branches have the same dependencies.
+
+Note: Use this in combination with `npm install` to get rid of **fringe** errors.
+
 ### postclean-all
 
 Deletes `node_modules` from the root package.
+
+Note: Called automatically after `clean-all`. Do not use directly.
 
 ### postinstall
 
@@ -92,11 +104,11 @@ to test specific package[s] only.
 
 ### build
 
-Runs `tsc`.
+Runs `tsc`. This will create the `dist` folder which contains all transpiled sources including tests and also the generated type definitions.
 
 ### clean
 
-Deletes the `.nyc_output`, `coverage` and `dist` folders from the package.
+Deletes the `.nyc_output`, `coverage`, and `dist` folders from the package.
 
 ### clean-all
 
@@ -109,6 +121,10 @@ Runs `eslint`.
 ### lint-fix
 
 Runs `eslint --fix`.
+
+### pretest
+
+Runs `clean`, `lint`, and `build` before `test`.
 
 ### test
 
@@ -116,11 +132,11 @@ Runs `eslint --fix`.
 
 ### build
 
-Runs `tsc`.
+Runs `tsc`. This will create the `dist` folder which contains all transpiled sources including tests and also the generated type definitions.
 
 ### clean
 
-Deletes the `.nyc_output`, `coverage` and `dist` folders from the package.
+Deletes the `.nyc_output`, `coverage`, and `dist` folders from the package.
 
 ### clean-all
 
@@ -133,6 +149,10 @@ Runs `eslint`.
 ### lint-fix
 
 Runs `eslint --fix`.
+
+### pretest
+
+Runs `clean`, `lint`, and `build` before `test`.
 
 ### test
 
@@ -140,11 +160,11 @@ Runs `eslint --fix`.
 
 ### build
 
-Runs `tsc`.
+Runs `tsc`. This will create the `dist` folder which contains all transpiled sources including tests and also the generated type definitions.
 
 ### clean
 
-Deletes the `.nyc_output`, `coverage` and `dist` folders from the package.
+Deletes the `.nyc_output`, `coverage`, and `dist` folders from the package.
 
 ### clean-all
 
@@ -157,6 +177,10 @@ Runs `eslint`.
 ### lint-fix
 
 Runs `eslint --fix`.
+
+### pretest
+
+Runs `clean`, `lint`, and `build` before `test`.
 
 ### test
 
@@ -170,11 +194,11 @@ Runs `eslint --fix`.
 
 ### build
 
-Runs `tsc`.
+Runs `tsc`. This will create the `dist` folder which contains all transpiled sources including tests and also the generated type definitions.
 
 ### clean
 
-Deletes the `.nyc_output`, `coverage` and `dist` folders from the package.
+Deletes the `.nyc_output`, `coverage`, and `dist` folders from the package.
 
 ### clean-all
 
@@ -189,6 +213,8 @@ Runs `eslint`.
 Runs `eslint --fix`.
 
 ### pretest
+
+Runs `clean`, `lint`, and `build` before `test`.
 
 ### test
 
@@ -196,11 +222,11 @@ Runs `eslint --fix`.
 
 ### build
 
-Runs `tsc`.
+Runs `tsc`. This will create the `dist` folder which contains all transpiled sources including tests and also the generated type definitions.
 
 ### clean
 
-Deletes the `.nyc_output`, `coverage` and `dist` folders from the package.
+Deletes the `.nyc_output`, `coverage`, and `dist` folders from the package.
 
 ### clean-all
 
@@ -216,9 +242,11 @@ Runs `eslint --fix`.
 
 ### pretest
 
+Runs `clean`, `lint`, and `build` before `test`.
+
 ### test
 
-Runs `test:standard`, `test:focus` and `test:coverage`.
+Runs `test:standard`, `test:focus`, and `test:coverage`.
 
 ### test:standard
 
@@ -236,11 +264,11 @@ Runs a `nyc report` coverage check.
 
 ### build
 
-Runs `tsc`.
+Runs `tsc`. This will create the `dist` folder which contains all transpiled sources including tests and also the generated type definitions.
 
 ### clean
 
-Deletes the `.nyc_output`, `coverage` and `dist` folders from the package.
+Deletes the `.nyc_output`, `coverage`, and `dist` folders from the package.
 
 ### clean-all
 
@@ -256,7 +284,7 @@ Runs `eslint --fix`.
 
 ### pretest
 
-Runs `clean`, `lint` and `build` before `test`.
+Runs `clean`, `lint`, and `build` before `test`.
 
 ### test
 
