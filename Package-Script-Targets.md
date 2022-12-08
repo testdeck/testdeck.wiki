@@ -2,7 +2,9 @@
 
 ## Root Package
 
-### `postinstall`
+### `changelog`
+
+### `build`
 
 ### `clean`
 
@@ -10,7 +12,11 @@
 
 ### `postclean-all`
 
-### `build`
+### `postinstall`
+
+### `prelerna-publish`
+
+### `lerna-publish`
 
 ### `lint`
 
@@ -18,21 +24,13 @@
 
 ### `test`
 
-### `prelerna-publish`
-
-### `lerna-publish`
-
-### `changelog`
-
 ## core
+
+### `build`
 
 ### `clean`
 
 ### `clean-all`
-
-### `postclean-all`
-
-### `build`
 
 ### `lint`
 
@@ -42,33 +40,67 @@
 
 ## di-typedi
 
+### `build`
+
 ### `clean`
 
 ### `clean-all`
 
-### `postclean-all`
+### `lint`
+
+### `lint-fix`
+
+### `test`
+
+## jasmine
 
 ### `build`
+
+### `clean`
+
+### `clean-all`
 
 ### `lint`
 
 ### `lint-fix`
+
+### `test`
+
+### `test:standard`
+
+### `test:focus`
+
+### `test:coverage`
+
+## jest
+
+### `build`
+
+### `clean`
+
+### `clean-all`
+
+### `lint`
+
+### `lint-fix`
+
+### `pretest`
 
 ### `test`
 
 ## mocha
 
+### `build`
+
 ### `clean`
 
 ### `clean-all`
 
-### `postclean-all`
-
-### `build`
-
 ### `lint`
 
 ### `lint-fix`
+
+### `pretest`
 
 ### `test`
 
@@ -76,54 +108,20 @@
 
 ### `test:focus`
 
-## jasmine
-
-### `clean`
-
-### `clean-all`
-
-### `postclean-all`
-
-### `build`
-
-### `lint`
-
-### `lint-fix`
-
-### `test`
-
-### `test:standard`
-
-### `test:focus`
-
-## jest
-
-### `clean`
-
-### `clean-all`
-
-### `postclean-all`
-
-### `build`
-
-### `lint`
-
-### `lint-fix`
-
-### `test`
+### `test:coverage`
 
 ## vitest
 
+### `build`
+
 ### `clean`
 
 ### `clean-all`
 
-### `postclean-all`
-
-### `build`
-
 ### `lint`
 
 ### `lint-fix`
+
+### `pretest`
 
 ### `test`
