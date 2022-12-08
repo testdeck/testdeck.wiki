@@ -42,7 +42,7 @@ Deletes `node_modules` from the root package.
 
 ### `postinstall`
 
-Bootstraps `lerna` and all packages.
+Bootstraps `lerna` and all packages after that `npm install` was run.
 
 ### `prelerna-publish`
 
