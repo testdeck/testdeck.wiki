@@ -44,7 +44,7 @@ Note: This prepares the working directory for a clean `npm install`.
 
 Note: You have to use this whenever you switch between branches unless these branches have the same dependencies.
 
-Note: Use this in combination with `npm install` to get rid of **fringe** errors.
+Note: Use this to get rid of **fringe** errors.
 
 ### postclean-all
 
