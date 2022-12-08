@@ -198,11 +198,19 @@ Runs `clean` and also deletes `node_modules` from the package.
 
 ### `test`
 
+Runs `test:standard`, `test:focus` and `test:coverage`.
+
 ### `test:standard`
+
+Runs `nyc mocha` for all tests in `test/`.
 
 ### `test:focus`
 
+Runs `nyc mocha` for all tests in `test/focus` without cleaning the coverage data.
+
 ### `test:coverage`
+
+Runs a `nyc report` coverage check.
 
 ## vitest
 
@@ -224,4 +232,8 @@ Runs `clean` and also deletes `node_modules` from the package.
 
 ### `pretest`
 
+Runs `clean`, `lint` and `build` before `test`.
+
 ### `test`
+
+Runs `vitest` with coverage check.
