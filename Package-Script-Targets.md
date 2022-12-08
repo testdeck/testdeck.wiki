@@ -104,7 +104,11 @@ Runs `clean` and also deletes `node_modules` from the package.
 
 ### `lint`
 
+Runs `eslint`.
+
 ### `lint-fix`
+
+Runs `eslint --fix`.
 
 ### `test`
 
@@ -124,7 +128,11 @@ Runs `clean` and also deletes `node_modules` from the package.
 
 ### `lint`
 
+Runs `eslint`.
+
 ### `lint-fix`
+
+Runs `eslint --fix`.
 
 ### `test`
 
@@ -144,7 +152,11 @@ Runs `clean` and also deletes `node_modules` from the package.
 
 ### `lint`
 
+Runs `eslint`.
+
 ### `lint-fix`
+
+Runs `eslint --fix`.
 
 ### `test`
 
@@ -170,7 +182,11 @@ Runs `clean` and also deletes `node_modules` from the package.
 
 ### `lint`
 
+Runs `eslint`.
+
 ### `lint-fix`
+
+Runs `eslint --fix`.
 
 ### `pretest`
 
@@ -192,7 +208,11 @@ Runs `clean` and also deletes `node_modules` from the package.
 
 ### `lint`
 
+Runs `eslint`.
+
 ### `lint-fix`
+
+Runs `eslint --fix`.
 
 ### `pretest`
 
@@ -228,7 +248,11 @@ Runs `clean` and also deletes `node_modules` from the package.
 
 ### `lint`
 
+Runs `eslint`.
+
 ### `lint-fix`
+
+Runs `eslint --fix`.
 
 ### `pretest`
 
