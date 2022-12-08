@@ -72,7 +72,11 @@
 
 ### `test`
 
-## testdeck/jasmine
+### `test:standard`
+
+### `test:focus`
+
+## jasmine
 
 ### `clean`
 
@@ -87,6 +91,10 @@
 ### `lint-fix`
 
 ### `test`
+
+### `test:standard`
+
+### `test:focus`
 
 ## jest
 
