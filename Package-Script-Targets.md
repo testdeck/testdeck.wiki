@@ -10,7 +10,7 @@ Runs `lerna-changelog`.
 
 Recursively runs the `build` target in all packages using `lerna`.
 
-Note: You should first run `clean` to remove stale data in the packages' `dist` folders.
+:bell: You should first run `clean` to remove stale data in the packages' `dist` folders.
 
 Use
 
@@ -24,7 +24,7 @@ to build specific package[s] only.
 
 Recursively runs the `clean` target in all packages using `lerna`.
 
-Note: This prepares [all] packages for a clean `build`.
+:bell: This prepares [all] packages for a clean `build`.
 
 Use
 
@@ -40,25 +40,29 @@ Recursively runs the `clean-all` target in all packages using `lerna`.
 
 Important: Do not scope this.
 
-Note: This prepares the working directory for a clean `npm install`.
+:bell: This prepares the working directory for a clean `npm install`.
 
-Note: You have to use this whenever you switch between branches unless these branches have the same dependencies.
+:bell: You have to use this whenever you switch between branches unless these branches have the same dependencies.
 
-Note: Use this to get rid of **fringe** errors.
+:bell: Use this to get rid of **fringe** errors.
 
 ### postclean-all
 
 Deletes `node_modules` from the root package.
 
-Note: Called automatically after `clean-all`. Do not use it directly.
+:warning: Called automatically. Do not use it directly.
 
 ### postinstall
 
 Bootstraps `lerna` and all packages after that `npm install` was run.
 
+:warning: Called automatically. Do not use it directly.
+
 ### prelerna-publish
 
 Runs `clean-all`, `install`, and `build` before `lerna-publish`.
+
+:warning: Called automatically. Do not use it directly.
 
 ### lerna-publish
 
@@ -114,9 +118,9 @@ Deletes the `.nyc_output`, `coverage`, and `dist` folders from the package.
 
 Runs `clean` and also deletes `node_modules` from the package.
 
-Note: You must not use this target on the package directly, use `clean-all` from the root package instead.
+:warning: You must not use this target on the package directly, use `clean-all` from the root package instead.
 
-Note: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages that will be lost when running this target directly.
+:bell: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages that will be lost when running this target directly.
 
 ### lint
 
@@ -146,9 +150,9 @@ Deletes the `.nyc_output`, `coverage`, and `dist` folders from the package.
 
 Runs `clean` and also deletes `node_modules` from the package.
 
-Note: You must not use this target on the package directly, use `clean-all` from the root package instead.
+:warning: You must not use this target on the package directly, use `clean-all` from the root package instead.
 
-Note: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages that will be lost when running this target directly.
+:bell: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages that will be lost when running this target directly.
 
 ### lint
 
@@ -178,9 +182,9 @@ Deletes the `.nyc_output`, `coverage`, and `dist` folders from the package.
 
 Runs `clean` and also deletes `node_modules` from the package.
 
-Note: You must not use this target on the package directly, use `clean-all` from the root package instead.
+:warning: You must not use this target on the package directly, use `clean-all` from the root package instead.
 
-Note: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages that will be lost when running this target directly.
+:bell: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages that will be lost when running this target directly.
 
 ### lint
 
@@ -216,9 +220,9 @@ Deletes the `.nyc_output`, `coverage`, and `dist` folders from the package.
 
 Runs `clean` and also deletes `node_modules` from the package.
 
-Note: You must not use this target on the package directly, use `clean-all` from the root package instead.
+:warning: You must not use this target on the package directly, use `clean-all` from the root package instead.
 
-Note: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages that will be lost when running this target directly.
+:bell: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages that will be lost when running this target directly.
 
 ### lint
 
@@ -248,9 +252,9 @@ Deletes the `.nyc_output`, `coverage`, and `dist` folders from the package.
 
 Runs `clean` and also deletes `node_modules` from the package.
 
-Note: You must not use this target on the package directly, use `clean-all` from the root package instead.
+:warning: You must not use this target on the package directly, use `clean-all` from the root package instead.
 
-Note: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages that will be lost when running this target directly.
+:bell: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages that will be lost when running this target directly.
 
 ### lint
 
@@ -294,10 +298,9 @@ Deletes the `.nyc_output`, `coverage`, and `dist` folders from the package.
 
 Runs `clean` and also deletes `node_modules` from the package.
 
-Note: You must not use this target on the package directly, use `clean-all` from the root package instead.
+:warning: You must not use this target on the package directly, use `clean-all` from the root package instead.
 
-Note: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages that will be lost when running this target directly.
-
+:bell: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages that will be lost when running this target directly.
 
 ### lint
 
