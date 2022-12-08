@@ -10,13 +10,31 @@ Runs `lerna-changelog`.
 
 Recursively runs the `build` target in all packages using `lerna`.
 
+Use
+
+```
+npm run build -- --scope=<package>
+```
+
+to build specific package[s] only.
+
 ### `clean`
 
 Recursively runs the `clean` target in all packages using `lerna`.
 
+Use
+
+```
+npm run clean -- --scope=<package>
+```
+
+to clean specific package[s] only.
+
 ### `clean-all`
 
 Recursively runs the `clean-all` target in all packages using `lerna`.
+
+Do not scope this.
 
 ### `postclean-all`
 
@@ -38,13 +56,37 @@ Runs `lerna-publish`.
 
 Recursively runs the `lint` target in all packages using `lerna`.
 
+Use
+
+```
+npm run lint -- --scope=<package>
+```
+
+to lint specific package[s] only.
+
 ### `lint-fix`
 
 Recursively runs the `lint-fix` target in all packages using `lerna`.
 
+Use
+
+```
+npm run lint-fix -- --scope=<package>
+```
+
+to fix linter issues for specific package[s] only.
+
 ### `test`
 
 Recursively runs the `test` target in all packages using `lerna`.
+
+Use
+
+```
+npm run test -- --scope=<package>
+```
+
+to test specific package[s] only.
 
 ## core
 
