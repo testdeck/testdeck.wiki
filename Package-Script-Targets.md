@@ -96,7 +96,11 @@ Runs `tsc`.
 
 ### `clean`
 
+Deletes the `.nyc_output`, `coverage` and `dist` folders from the package.
+
 ### `clean-all`
+
+Runs `clean` and also deletes `node_modules` from the package.
 
 ### `lint`
 
@@ -112,7 +116,11 @@ Runs `tsc`.
 
 ### `clean`
 
+Deletes the `.nyc_output`, `coverage` and `dist` folders from the package.
+
 ### `clean-all`
+
+Runs `clean` and also deletes `node_modules` from the package.
 
 ### `lint`
 
@@ -128,7 +136,11 @@ Runs `tsc`.
 
 ### `clean`
 
+Deletes the `.nyc_output`, `coverage` and `dist` folders from the package.
+
 ### `clean-all`
+
+Runs `clean` and also deletes `node_modules` from the package.
 
 ### `lint`
 
@@ -150,7 +162,11 @@ Runs `tsc`.
 
 ### `clean`
 
+Deletes the `.nyc_output`, `coverage` and `dist` folders from the package.
+
 ### `clean-all`
+
+Runs `clean` and also deletes `node_modules` from the package.
 
 ### `lint`
 
@@ -168,7 +184,11 @@ Runs `tsc`.
 
 ### `clean`
 
+Deletes the `.nyc_output`, `coverage` and `dist` folders from the package.
+
 ### `clean-all`
+
+Runs `clean` and also deletes `node_modules` from the package.
 
 ### `lint`
 
@@ -192,7 +212,11 @@ Runs `tsc`.
 
 ### `clean`
 
+Deletes the `.nyc_output`, `coverage` and `dist` folders from the package.
+
 ### `clean-all`
+
+Runs `clean` and also deletes `node_modules` from the package.
 
 ### `lint`
 
