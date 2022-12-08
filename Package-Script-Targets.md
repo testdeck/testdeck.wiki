@@ -8,15 +8,15 @@ Runs `lerna-changelog`.
 
 ### `build`
 
-Recursively runs the `build` target in all packages.
+Recursively runs the `build` target in all packages using `lerna`.
 
 ### `clean`
 
-Recursively runs the `clean` target in all packages.
+Recursively runs the `clean` target in all packages using `lerna`.
 
 ### `clean-all`
 
-Recursively runs the `clean-all` target in all packages.
+Recursively runs the `clean-all` target in all packages using `lerna`.
 
 ### `postclean-all`
 
@@ -32,21 +32,25 @@ Runs `clean-all`, `install`, and `build` prior to `lerna-publish`.
 
 ### `lerna-publish`
 
+Runs `lerna-publish`.
+
 ### `lint`
 
-Recursively runs the `lint` target in all packages.
+Recursively runs the `lint` target in all packages using `lerna`.
 
 ### `lint-fix`
 
-Recursively runs the `lint-fix` target in all packages.
+Recursively runs the `lint-fix` target in all packages using `lerna`.
 
 ### `test`
 
-Recursively runs the `test` target in all packages.
+Recursively runs the `test` target in all packages using `lerna`.
 
 ## core
 
 ### `build`
+
+Runs `tsc`.
 
 ### `clean`
 
@@ -62,6 +66,8 @@ Recursively runs the `test` target in all packages.
 
 ### `build`
 
+Runs `tsc`.
+
 ### `clean`
 
 ### `clean-all`
@@ -75,6 +81,8 @@ Recursively runs the `test` target in all packages.
 ## jasmine
 
 ### `build`
+
+Runs `tsc`.
 
 ### `clean`
 
@@ -96,6 +104,8 @@ Recursively runs the `test` target in all packages.
 
 ### `build`
 
+Runs `tsc`.
+
 ### `clean`
 
 ### `clean-all`
@@ -111,6 +121,8 @@ Recursively runs the `test` target in all packages.
 ## mocha
 
 ### `build`
+
+Runs `tsc`.
 
 ### `clean`
 
@@ -133,6 +145,8 @@ Recursively runs the `test` target in all packages.
 ## vitest
 
 ### `build`
+
+Runs `tsc`.
 
 ### `clean`
 
