@@ -114,8 +114,9 @@ Deletes the `.nyc_output`, `coverage`, and `dist` folders from the package.
 
 Runs `clean` and also deletes `node_modules` from the package.
 
-Note: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages.
 Note: You must not use this target on the package directly, use `clean-all` from the root package instead.
+
+Note: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages.
 
 ### lint
 
@@ -145,8 +146,9 @@ Deletes the `.nyc_output`, `coverage`, and `dist` folders from the package.
 
 Runs `clean` and also deletes `node_modules` from the package.
 
-Note: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages.
 Note: You must not use this target on the package directly, use `clean-all` from the root package instead.
+
+Note: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages.
 
 ### lint
 
@@ -176,8 +178,9 @@ Deletes the `.nyc_output`, `coverage`, and `dist` folders from the package.
 
 Runs `clean` and also deletes `node_modules` from the package.
 
-Note: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages.
 Note: You must not use this target on the package directly, use `clean-all` from the root package instead.
+
+Note: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages.
 
 ### lint
 
@@ -213,8 +216,9 @@ Deletes the `.nyc_output`, `coverage`, and `dist` folders from the package.
 
 Runs `clean` and also deletes `node_modules` from the package.
 
-Note: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages.
 Note: You must not use this target on the package directly, use `clean-all` from the root package instead.
+
+Note: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages.
 
 ### lint
 
@@ -244,8 +248,9 @@ Deletes the `.nyc_output`, `coverage`, and `dist` folders from the package.
 
 Runs `clean` and also deletes `node_modules` from the package.
 
-Note: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages.
 Note: You must not use this target on the package directly, use `clean-all` from the root package instead.
+
+Note: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages.
 
 ### lint
 
@@ -289,8 +294,10 @@ Deletes the `.nyc_output`, `coverage`, and `dist` folders from the package.
 
 Runs `clean` and also deletes `node_modules` from the package.
 
-Note: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages.
 Note: You must not use this target on the package directly, use `clean-all` from the root package instead.
+
+Note: `lerna` established links to other ***testdeck*** packages and other, commonly shared packages.
+
 
 ### lint
 
