@@ -2,11 +2,11 @@
 
 ## Root Package
 
-### `changelog`
+### changelog
 
 Runs `lerna-changelog`.
 
-### `build`
+### build
 
 Recursively runs the `build` target in all packages using `lerna`.
 
@@ -18,7 +18,7 @@ npm run build -- --scope=<package>
 
 to build specific package[s] only.
 
-### `clean`
+### clean
 
 Recursively runs the `clean` target in all packages using `lerna`.
 
@@ -30,29 +30,29 @@ npm run clean -- --scope=<package>
 
 to clean specific package[s] only.
 
-### `clean-all`
+### clean-all
 
 Recursively runs the `clean-all` target in all packages using `lerna`.
 
 Do not scope this.
 
-### `postclean-all`
+### postclean-all
 
 Deletes `node_modules` from the root package.
 
-### `postinstall`
+### postinstall
 
 Bootstraps `lerna` and all packages after that `npm install` was run.
 
-### `prelerna-publish`
+### prelerna-publish
 
 Runs `clean-all`, `install`, and `build` prior to `lerna-publish`.
 
-### `lerna-publish`
+### lerna-publish
 
 Runs `lerna-publish`.
 
-### `lint`
+### lint
 
 Recursively runs the `lint` target in all packages using `lerna`.
 
@@ -64,7 +64,7 @@ npm run lint -- --scope=<package>
 
 to lint specific package[s] only.
 
-### `lint-fix`
+### lint-fix
 
 Recursively runs the `lint-fix` target in all packages using `lerna`.
 
@@ -76,7 +76,7 @@ npm run lint-fix -- --scope=<package>
 
 to fix linter issues for specific package[s] only.
 
-### `test`
+### test
 
 Recursively runs the `test` target in all packages using `lerna`.
 
@@ -88,176 +88,176 @@ npm run test -- --scope=<package>
 
 to test specific package[s] only.
 
-## core
+## @testdeck/core (packages/core)
 
-### `build`
-
-Runs `tsc`.
-
-### `clean`
-
-Deletes the `.nyc_output`, `coverage` and `dist` folders from the package.
-
-### `clean-all`
-
-Runs `clean` and also deletes `node_modules` from the package.
-
-### `lint`
-
-Runs `eslint`.
-
-### `lint-fix`
-
-Runs `eslint --fix`.
-
-### `test`
-
-## di-typedi
-
-### `build`
+### build
 
 Runs `tsc`.
 
-### `clean`
+### clean
 
 Deletes the `.nyc_output`, `coverage` and `dist` folders from the package.
 
-### `clean-all`
+### clean-all
 
 Runs `clean` and also deletes `node_modules` from the package.
 
-### `lint`
+### lint
 
 Runs `eslint`.
 
-### `lint-fix`
+### lint-fix
 
 Runs `eslint --fix`.
 
-### `test`
+### test
 
-## jasmine
+## @testdeck/di-typedi (packages/di-typedi)
 
-### `build`
+### build
 
 Runs `tsc`.
 
-### `clean`
+### clean
 
 Deletes the `.nyc_output`, `coverage` and `dist` folders from the package.
 
-### `clean-all`
+### clean-all
 
 Runs `clean` and also deletes `node_modules` from the package.
 
-### `lint`
+### lint
 
 Runs `eslint`.
 
-### `lint-fix`
+### lint-fix
 
 Runs `eslint --fix`.
 
-### `test`
+### test
 
-### `test:standard`
+## @testdeck/jasmine (packages/jasmine)
 
-### `test:focus`
-
-### `test:coverage`
-
-## jest
-
-### `build`
+### build
 
 Runs `tsc`.
 
-### `clean`
+### clean
 
 Deletes the `.nyc_output`, `coverage` and `dist` folders from the package.
 
-### `clean-all`
+### clean-all
 
 Runs `clean` and also deletes `node_modules` from the package.
 
-### `lint`
+### lint
 
 Runs `eslint`.
 
-### `lint-fix`
+### lint-fix
 
 Runs `eslint --fix`.
 
-### `pretest`
+### test
 
-### `test`
+### test:standard
 
-## mocha
+### test:focus
 
-### `build`
+### test:coverage
+
+## @testdeck/jest (packages/jest)
+
+### build
 
 Runs `tsc`.
 
-### `clean`
+### clean
 
 Deletes the `.nyc_output`, `coverage` and `dist` folders from the package.
 
-### `clean-all`
+### clean-all
 
 Runs `clean` and also deletes `node_modules` from the package.
 
-### `lint`
+### lint
 
 Runs `eslint`.
 
-### `lint-fix`
+### lint-fix
 
 Runs `eslint --fix`.
 
-### `pretest`
+### pretest
 
-### `test`
+### test
+
+## @testdeck/mocha (packages/mocha)
+
+### build
+
+Runs `tsc`.
+
+### clean
+
+Deletes the `.nyc_output`, `coverage` and `dist` folders from the package.
+
+### clean-all
+
+Runs `clean` and also deletes `node_modules` from the package.
+
+### lint
+
+Runs `eslint`.
+
+### lint-fix
+
+Runs `eslint --fix`.
+
+### pretest
+
+### test
 
 Runs `test:standard`, `test:focus` and `test:coverage`.
 
-### `test:standard`
+### test:standard
 
 Runs `nyc mocha` for all tests in `test/`.
 
-### `test:focus`
+### test:focus
 
 Runs `nyc mocha` for all tests in `test/focus` without cleaning the coverage data.
 
-### `test:coverage`
+### test:coverage
 
 Runs a `nyc report` coverage check.
 
-## vitest
+## @testdeck/vitest (packages/vitest)
 
-### `build`
+### build
 
 Runs `tsc`.
 
-### `clean`
+### clean
 
 Deletes the `.nyc_output`, `coverage` and `dist` folders from the package.
 
-### `clean-all`
+### clean-all
 
 Runs `clean` and also deletes `node_modules` from the package.
 
-### `lint`
+### lint
 
 Runs `eslint`.
 
-### `lint-fix`
+### lint-fix
 
 Runs `eslint --fix`.
 
-### `pretest`
+### pretest
 
 Runs `clean`, `lint` and `build` before `test`.
 
-### `test`
+### test
 
 Runs `vitest` with coverage check.
